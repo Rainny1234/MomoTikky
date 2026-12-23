@@ -1,9 +1,9 @@
 {
-  "latest_version": "2.0.1",
-  "download_url": "https://github.com/Rainny1234/MomoTikky/releases/download/v2.0.1/Livestyle-Setup-2.0.1.exe",
-  "changelog": "อัพเดตครั้งใหญ่! LiveStyle 2.0.1 เปลี่ยนหน้าตา เพิ่มเสียงสิริเพิ่มเติม และโปรแกรมให้เบาเครื่องมากขึ้น !!",
+  "latest_version": "2.0.2",
+  "download_url": "https://github.com/Rainny1234/MomoTikky/releases/download/v2.0.2/Livestyle-Setup-2.0.2.exe",
+  "changelog": "อัพเดตครั้งใหญ่! LiveStyle 2.0.2 เปลี่ยนหน้าตา เพิ่มเสียงสิริเพิ่มเติม และโปรแกรมให้เบาเครื่องมากขึ้น !!",
   "is_mandatory": false,
-  "sha256": "5b2cf90e0b2da080954c51cc051038e0993544044887a77c38522a74773af0db",
-  "size": 265123483,
-  "released_at": 1798018771321
+  "sha256": "5bbfffd784e5a6e17118ccdc57ba6855a83d59e355ab08cf1800e897bede5be9",
+  "size": 265175951,
+  "released_at": 1798022668064
 }
